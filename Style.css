@@ -1,0 +1,122 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body y fondo */
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #806721, #000428);
+  color: #333;
+  line-height: 1.75;
+  font-size: 16px;
+  padding: 0 20px;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #7e6b39, #000428);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 0 0 10px 10px;
+}
+
+header h1 {
+  font-size: 2.8em;
+  margin-bottom: 10px;
+}
+
+/* Secciones */
+section {
+  background-color: #cdcca0;
+  padding: 30px 25px;
+  margin: 40px auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+section:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Títulos h2 */
+section > h2 {
+  color: #003366;
+  margin-bottom: 15px;
+  border-left: 6px solid #004e92;
+  padding-left: 12px;
+  font-size: 1.8em;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+section > h2:hover {
+  color: #005bbb;
+}
+
+/* Contenedor de la imagen (oculta y muestra) */
+.imagen-container {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease, padding 0.5s ease, opacity 0.4s ease;
+  padding: 0;
+  opacity: 0;
+  margin-bottom: 20px;
+}
+
+/* Cuando se activa (clase show) */
+.imagen-container.show {
+  max-height: 600px; /* suficiente para la mayoría de imágenes */
+  padding: 15px 0;
+  opacity: 1;
+}
+
+/* Imagen dentro del contenedor */
+.imagen-container img {
+  width: 100%;         /* que ocupe el ancho completo */
+  height: auto;        /* que mantenga proporción */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: block;
+}
+
+/* Títulos h3 */
+h3 {
+  color: #004e92;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 1.4em;
+}
+
+/* Listas */
+ul {
+  margin-left: 25px;
+  margin-top: 10px;
+}
+
+ul li {
+  margin-bottom: 10px;
+  padding-left: 5px;
+  list-style-type: disc;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #000428;
+  color: #ccc;
+  padding: 20px;
+  margin-top: 60px;
+  font-size: 0.9em;
+  border-top: 3px solid #004e92;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
